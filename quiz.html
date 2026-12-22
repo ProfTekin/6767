@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slang quiz | 67 Club</title>
+  <link rel="icon" href="six-seven.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="quiz.js" defer></script>
+</head>
+<body>
+  <!-- All pages live in the same folder, so a filename is enough. -->
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><span>67</span> CLUB</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="slang.html">Slang dictionary</a>
+        <a href="quiz.html" aria-current="page">Quiz</a>
+        <a href="snake.html">Snake</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="dots">
+      <div class="wrap test">
+        <div>
+          <h1>Slang <em>quiz</em></h1>
+          <img id="bird" src="exam.png" alt="A pigeon sweating over an exam">
+        </div>
+        <div class="paper">
+          <strong id="counter">Five questions</strong>
+          <h2 id="question" tabindex="-1">Ready?</h2>
+          <noscript>Enable JavaScript to play the quiz.</noscript>
+          <div id="options"></div>
+          <p id="feedback" role="status"></p>
+          <button class="button" id="next" hidden>Next question →</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap bar">
+      <strong>67 CLUB © 2026</strong>
+      <span>Made with HTML and zero adult supervision.</span>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake | 67 Club</title>
+  <link rel="icon" href="six-seven.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="snake.js" defer></script>
+</head>
+<body>
+  <!-- All pages live in the same folder, so a filename is enough. -->
+  <header>
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><span>67</span> CLUB</a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="slang.html">Slang dictionary</a>
+        <a href="quiz.html">Quiz</a>
+        <a href="snake.html" aria-current="page">Snake</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="dots">
+      <div class="wrap arcade">
+        <div class="rules">
+          <span class="tag">★ 67 Club arcade</span>
+          <h1>Snake<em>!</em></h1>
+          <p>Eat the pizza. Dodge the walls and your own tail. Get to 67 slices for maximum aura.</p>
+          <p class="keys">Move with the arrow keys or WASD. Press Space to pause or resume.</p>
+        </div>
+
+        <div class="game">
+          <div class="scores">
+            <span>Score <b id="score">0</b></span>
+            <span>Best this visit <b id="best">0</b></span>
+          </div>
+          <canvas width="510" height="510" aria-label="Snake game board"></canvas>
+          <p id="status" role="status">Ready for a slice?</p>
+          <div class="controls">
+            <button id="start" class="button">Start game</button>
+            <button id="restart" class="button white" hidden>Restart</button>
+          </div>
+          <div class="pad" aria-label="Direction controls">
+            <button data-key="ArrowLeft" aria-label="Left">←</button>
+            <button data-key="ArrowUp" aria-label="Up">↑</button>
+            <button data-key="ArrowDown" aria-label="Down">↓</button>
+            <button data-key="ArrowRight" aria-label="Right">→</button>
+          </div>
+          <noscript>Enable JavaScript to play Snake.</noscript>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap bar">
+      <strong>67 CLUB © 2026</strong>
+      <span>Made with HTML and zero adult supervision.</span>
+    </div>
+  </footer>
+</body>
+</html>
